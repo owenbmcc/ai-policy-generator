@@ -1,1 +1,1 @@
-This repo has moved: https://username.github.io/ai-statement-generator
+This repo has moved: https://github.com/owenbmcc/ai-statement-generator
