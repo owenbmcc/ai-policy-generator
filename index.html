@@ -6,14 +6,14 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://cdnjs.cloudflare.com blob:; style-src 'self' https://cdnjs.cloudflare.com https://fonts.googleapis.com 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;">
 
     <link rel="icon" type="image/x-icon" href="./favicon.ico">
-    <meta name="description" content="An AI policy statement generator designed for faculty at BMCC.">
+    <meta name="description" content="An AI syllabus statement generator designed for faculty at BMCC.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://owenbmcc.github.io/ai-policy-generator/">
-    <meta property="og:title" content="AI Policy Statement Generator">
-    <meta property="og:description" content="An AI policy statement generator designed for faculty at BMCC.">
-    <meta property="og:image" content="https://owenbmcc.github.io/ai-policy-generator/image.png">
+    <meta property="og:url" content="https://owenbmcc.github.io/ai-statement-generator/">
+    <meta property="og:title" content="AI Syllabus Statement Generator">
+    <meta property="og:description" content="An AI statement statement generator designed for faculty at BMCC.">
+    <meta property="og:image" content="https://owenbmcc.github.io/ai-statement-generator/image.png">
 
-    <title>AI Policy Statement Generator</title>
+    <title>AI Syllabus Statement Generator</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="skip.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -22,32 +22,32 @@
     <!-- necessary? maybe if this is pasted somewhere with other content? -->
     <!-- <a href="#main-content" class="skip-link">Skip to main content</a> -->
     <main id="main-content" class="container" role="main" tabindex="-1">
-        <h1>AI Policy Statement Generator</h1>
+        <h1>AI Syllabus Statement Generator</h1>
         
         <div class="form-container">
 
-            <!-- Policy Preview -->
-            <div class="preview-column main-column" role="region" aria-label="Policy Preview">
-                <h1>Policy preview</h1>
+            <!-- Statement Preview -->
+            <div class="preview-column main-column" role="region" aria-label="Statement Preview">
+                <h1>Statement preview</h1>
                 <div class="preview-container">
-                    <div id="previewContainer" class="policy-statement" role="region" aria-live="polite">
-                        <!-- Policy statement will be generated here -->
-                        Select options to generate your policy statement.
+                    <div id="previewContainer" class="statement-statement" role="region" aria-live="polite">
+                        <!-- Syllabus statement will be generated here -->
+                        Select options to generate your syllabus statement.
                     </div>
                     <div class="action-buttons">
                         <button type="button" id="startOverBtn" class="btn" aria-label="Start over and clear all selections">Start Over</button>
                         <button type="button" id="toggleIconsBtn" class="btn" aria-label="Remove icons from text">Toggle icons</button>
-                        <button type="button" id="downloadRTF" class="btn" aria-label="Download policy in multiple formats">Download</button>
-                        <button type="button" id="copyBtn" class="btn" aria-label="Copy policy text to clipboard">Copy Text</button>
-                        <button type="button" id="shareBtn" class="btn" aria-label="Share policy configuration">Share</button>
+                        <button type="button" id="downloadRTF" class="btn" aria-label="Download statement in multiple formats">Download</button>
+                        <button type="button" id="copyBtn" class="btn" aria-label="Copy statement text to clipboard">Copy Text</button>
+                        <button type="button" id="shareBtn" class="btn" aria-label="Share statement configuration">Share</button>
                     </div>
                 </div>
 
                 <footer class="app-footer">
                     <div class="footer-content">
                         <div class="acknowledgement">
-                            <p>Forked from <a href="https://ai.sunycreate.cloud/ai-policy-generator/" target="_blank">The AI Policy Generator</a>, created by Ed Beck and Tera Doty-Blance and shared under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International License <i class="fab fa-creative-commons" aria-hidden="true"></i> <i class="fab fa-creative-commons-by" aria-hidden="true"></i></a>.</p>
-                            <p>View <a href="https://github.com/owenbmcc/ai-policy-generator" target="_blank">source on GitHub</a>.</p>
+                            <p>Forked from <a href="https://ai.sunycreate.cloud/ai-statement-generator/" target="_blank">The AI Policy Generator</a>, created by Ed Beck and Tera Doty-Blance and shared under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International License <i class="fab fa-creative-commons" aria-hidden="true"></i> <i class="fab fa-creative-commons-by" aria-hidden="true"></i></a>.</p>
+                            <p>View <a href="https://github.com/owenbmcc/ai-statement-generator" target="_blank">source on GitHub</a>.</p>
                         </div>
 
                         <!-- <button id="embedBtn" class="btn btn-secondary" aria-label="Open embed code modal">Embed</button> -->
@@ -57,23 +57,23 @@
             </div>
 
             <!-- Options -->
-            <div class="questions-column main-column" role="region" aria-label="Policy Configuration">
-                <h1>Policy options</h1>
-                <form id="policyForm" class="policy-form" aria-label="AI Policy Configuration Form">
+            <div class="questions-column main-column" role="region" aria-label="Statement Configuration">
+                <h1>Statement options</h1>
+                <form id="statementForm" class="statement-form" aria-label="AI Statement Configuration Form">
 
-                    <!-- Question 1: Policy Scope -->
-                    <div class="question-container" id="question1" data-question="policyScope" role="group" aria-labelledby="scope-heading">
-                        <h2 id="scope-heading">Is this AI Policy for your entire course or for a specific assignment or activity?</h2>
+                    <!-- Question 1: Statement Scope -->
+                    <div class="question-container" id="question1" data-question="statementScope" role="group" aria-labelledby="scope-heading">
+                        <h2 id="scope-heading">Is this AI Statement for your entire course or for a specific assignment or activity?</h2>
                         <div class="options-grid" role="radiogroup" aria-labelledby="scope-heading">
                             <label class="option-card">
-                                <input type="radio" name="policyScope" value="course" required aria-describedby="course-desc">
+                                <input type="radio" name="statementScope" value="course" required aria-describedby="course-desc">
                                 <div class="card-content">
                                     <span aria-hidden="true" class="icon">📚</span>
                                     <span class="details">Entire Course</span>
                                 </div>
                             </label>
                             <label class="option-card">
-                                <input type="radio" name="policyScope" value="assignment" aria-describedby="assignment-desc">
+                                <input type="radio" name="statementScope" value="assignment" aria-describedby="assignment-desc">
                                 <div class="card-content">
                                     <span aria-hidden="true" class="icon">🗂️</span>
                                     <span class="details">Specific Assignment</span>
@@ -306,13 +306,13 @@
     <div id="embedModal" class="modal hidden" role="dialog" aria-labelledby="modal-title" aria-modal="true">
         <div class="modal-content">
             <div class="modal-header">
-                <h2 id="modal-title">Embed AI Policy Generator</h2>
+                <h2 id="modal-title">Embed AI Statement Generator</h2>
                 <button class="close-modal" aria-label="Close modal">
                     <span class="icon" aria-hidden="true">×</span>
                 </button>
             </div>
             <div class="modal-body">
-                <p>Copy and paste this code to embed the AI Policy Generator on your website or LMS:</p>
+                <p>Copy and paste this code to embed the AI Statement Generator on your website or LMS:</p>
                 <div class="code-container">
                     <pre><code id="embedCode"></code></pre>
                     <button id="copyEmbedBtn" class="btn" aria-label="Copy embed code to clipboard">
@@ -326,9 +326,9 @@
                         <iframe 
                             src="index.html" 
                             style="width: 100%; border: none; min-height: 400px;"
-                            title="AI Policy Generator Preview"
+                            title="AI Statement Generator Preview"
                             allow="clipboard-write"
-                            aria-label="Preview of the AI Policy Generator"
+                            aria-label="Preview of the AI Statement Generator"
                         ></iframe>
                     </div>
                 </div>
@@ -346,7 +346,7 @@
                 </button>
             </div>
             <div class="modal-body">
-                <p>Select the format you'd like to download your AI policy statement:</p>
+                <p>Select the format you'd like to download your AI statement statement:</p>
                 <div class="download-options">
                     <button id="downloadHTML" class="download-option">
                         <div class="option-icon">🌐</div>
